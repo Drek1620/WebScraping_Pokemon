@@ -1,0 +1,6 @@
+@WebScraping_Pokemon_HostAddress = http://localhost:5220
+
+GET {{WebScraping_Pokemon_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
